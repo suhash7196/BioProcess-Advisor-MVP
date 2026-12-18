@@ -1,0 +1,2 @@
+timestamp,flow_m3_d,influent_bod_mg_l,effluent_bod_mg_l,influent_nh4_mg_l,effluent_nh4_mg_l,effluent_no3_mg_l,mlss_mg_l,mlvss_mg_l,waste_flow_m3_d,waste_tss_mg_l,effluent_tss_mg_l,do_mg_l,temperature_c,blower_kwh
+2026-09-01,4692.8,207.4,15.1,26.9,4.13,7.8,3103.0,2294.2,68.9,9194.6,9.1,1.12,14.12,1110.7
